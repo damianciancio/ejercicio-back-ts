@@ -27,6 +27,8 @@ En src/repos deberán existir dos clases que implementen dicha interfaz una para
 
 Se deberá usar la clase correspondiente dependiendo del parámetro que se envía por consola. Las clases deberán ser intercambiables.
 
+Los archivos deben ser leídos de forma asíncrona
+
 ### Comandos por consola
 
 Listar usuarios desde csv:
